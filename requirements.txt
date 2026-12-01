@@ -1,0 +1,2 @@
+# No third-party dependencies. Standard library only (Python 3.10+).
+# Teams webhook calls use urllib; no `requests` needed.

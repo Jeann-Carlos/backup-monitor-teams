@@ -1,0 +1,11 @@
+# Never commit the webhook URL (it is a secret) or real backup inventories.
+*.env
+.env
+webhook.txt
+out/
+*.log
+
+__pycache__/
+*.pyc
+.venv/
+venv/
